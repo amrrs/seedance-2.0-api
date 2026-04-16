@@ -1,0 +1,32 @@
+{
+  "name": "seedance-2.0-api-examples",
+  "version": "1.0.0",
+  "description": "Node.js / JavaScript examples for the ByteDance Seedance 2.0 API on fal.ai (text-to-video, image-to-video, reference-to-video).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "t2v": "node text_to_video.mjs",
+    "i2v": "node image_to_video.mjs",
+    "r2v": "node reference_to_video.mjs",
+    "queue": "node queue_example.mjs"
+  },
+  "keywords": [
+    "seedance",
+    "seedance-2.0",
+    "seedance-api",
+    "bytedance",
+    "fal",
+    "fal.ai",
+    "text-to-video",
+    "image-to-video",
+    "reference-to-video",
+    "ai-video"
+  ],
+  "dependencies": {
+    "@fal-ai/client": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
